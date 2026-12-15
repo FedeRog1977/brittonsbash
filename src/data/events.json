@@ -1,6 +1,22 @@
 {
   "2026": [
     {
+      "id": "E2026019",
+      "projectIds": ["P2026024"],
+      "tags": ["projects"],
+      "prefix": "The Final Two'er VI",
+      "names": ["Sharpening Up"],
+      "startDate": "",
+      "endDate": "",
+      "description": "",
+      "images": [
+        {
+          "url": "",
+          "alt": ""
+        }
+      ]
+    },
+    {
       "id": "E2026018",
       "projectIds": [],
       "tags": ["projects"],
@@ -1536,10 +1552,7 @@
         "supermarkets": ["Maxima"],
         "departmentStores": ["G9"],
         "audioStores": ["HiFi Centras"],
-        "nostalgiaEffect": [
-          "Christmas lights in the thick snow",
-          "Brown-eyed brunette"
-        ]
+        "nostalgiaEffect": ["Christmas lights in the thick snow", "Brown-eyed brunette"]
       },
       "description": "",
       "images": [
@@ -3195,10 +3208,7 @@
       "startDate": "28th of March",
       "endDate": "30th of March",
       "features": {
-        "accommodation": [
-          "Inverness Youth Hostel",
-          "Cairngorm Lodge (Glenmore) Youth Hostel"
-        ]
+        "accommodation": ["Inverness Youth Hostel", "Cairngorm Lodge (Glenmore) Youth Hostel"]
       },
       "description": "We promised ourselves we would never let the Mullardoch Effect get to us again. We broke our promise. After a slightly... restless, shall we say... night in Inverness Youth Hostel, we hoped the Dearg Four would liven up our days. Upon approach to the first Munro however, we discovered how wrong we were to hope for that. It was four Munros worth of relentless 70mph gusts; horizontal snow, hail, and rain; annoyingly not-deep-enough and not-shallow-enough snow; and lacking ski goggles. There was a lot of struggle, a lot of pain, and even an end in tears. As always though; worth it. Although we didn't have time for the planned beef stew in Aviemore afterwards, we still made the-hell the most of it with some venison burgers and a fantastic f*ck-up at the portable desk, in the dining room of the Glenmore hostel. Sunday was nothing more than a routine trip to a cafe, and tour of the outdoor shops. Actually met Culshie Eli too, which was a rather unexpected delight.",
       "images": [
@@ -3479,14 +3489,7 @@
         "cities": ["Madrid"],
         "airports": ["Adolfo Suárez Madrid-Barajas Airport"],
         "accommodation": ["Andrea's Bathroom Floor"],
-        "districts": [
-          "Salamanca",
-          "Ibiza",
-          "Mayor",
-          "La Latina",
-          "Sevilla",
-          "San Miguel"
-        ],
+        "districts": ["Salamanca", "Ibiza", "Mayor", "La Latina", "Sevilla", "San Miguel"],
         "attractions": [
           "Plaza Mayor",
           "Palacio de Cristal",
@@ -3519,12 +3522,7 @@
           "Casa Dani",
           "Puzles Madrid"
         ],
-        "bars": [
-          "El Descorche",
-          "Lamiak Cava Baja",
-          "Bar Pitcher and Pipa",
-          "Frank And Furt"
-        ],
+        "bars": ["El Descorche", "Lamiak Cava Baja", "Bar Pitcher and Pipa", "Frank And Furt"],
         "bakeries": ["Manteigaria - Fábrica de Pasteles de Nata"],
         "chocolatiers": ["Chocolatería San Ginés"],
         "gelaterias": ["Amorino"],
@@ -5259,19 +5257,9 @@
           "Kanpai",
           "Yabaï Japanese Sandwich"
         ],
-        "bars": [
-          "Berliner Wunderbar",
-          "Au Trappiste",
-          "Miami Boulevard",
-          "Le Tagada Bar"
-        ],
+        "bars": ["Berliner Wunderbar", "Au Trappiste", "Miami Boulevard", "Le Tagada Bar"],
         "cafes": ["Les Cinq Marches"],
-        "bakeries": [
-          "Maison Lardeaux",
-          "Boris Lumé Boulangerie",
-          "Pain Pain",
-          "Au levain d'antan"
-        ],
+        "bakeries": ["Maison Lardeaux", "Boris Lumé Boulangerie", "Pain Pain", "Au levain d'antan"],
         "chocolatiers": ["Lindt"],
         "gelaterias": ["Amorino", "Venchi", "Il Gelato del Marchese"],
         "markets": [
@@ -5289,12 +5277,7 @@
           "La Grande Épicerie de Paris"
         ],
         "departmentStores": ["Le Bon Marché"],
-        "clothingStores": [
-          "Brandy Melville",
-          "Saint Laurent",
-          "Tumi",
-          "Sandro"
-        ],
+        "clothingStores": ["Brandy Melville", "Saint Laurent", "Tumi", "Sandro"],
         "interiorDesignStores": ["Jiang Qiong Er"],
         "technologyStores": ["..."],
         "audioStores": ["Star's Music"],
@@ -5305,13 +5288,7 @@
         "bicycleStores": ["Triathlon Bicycle"],
         "outdoorStores": ["Millet"],
         "tennisStores": ["Cinquième Set"],
-        "uniqueElements": [
-          "Fromagerie",
-          "Creperie",
-          "Patisserie",
-          "Boulangerie",
-          "Brasserie"
-        ],
+        "uniqueElements": ["Fromagerie", "Creperie", "Patisserie", "Boulangerie", "Brasserie"],
         "nostalgiaEffect": ["..."]
       },
       "description": "",
@@ -7154,11 +7131,7 @@
       "features": {
         "countries": ["Denmark"],
         "cities": ["Copenhagen"],
-        "districts": [
-          "Strøget",
-          "Gammelholm og Nyhavn",
-          "Freetown Christiania"
-        ],
+        "districts": ["Strøget", "Gammelholm og Nyhavn", "Freetown Christiania"],
         "attractions": [
           "Rosenborg Castle",
           "The King's Garden",
@@ -7173,14 +7146,7 @@
           "Copenhagen University"
         ],
         "accommodation": ["Generator Copenhagen", "Hotel Motel One København"],
-        "supermarkets": [
-          "Føtex Food",
-          "Netto",
-          "Spar",
-          "Super Brugsen",
-          "Brugsen",
-          "7-Eleven"
-        ],
+        "supermarkets": ["Føtex Food", "Netto", "Spar", "Super Brugsen", "Brugsen", "7-Eleven"],
         "shops": [
           "Magasin du Nord",
           "ILLUM",
@@ -8259,13 +8225,7 @@
           "Giardini Reali"
         ],
         "accommodation": ["Hotel Garibaldi", "YellowSquare Firenze"],
-        "supermarkets": [
-          "Carrefour",
-          "Pam Firenze Ottaviani",
-          "Interspar",
-          "Eurospar",
-          "Coop"
-        ],
+        "supermarkets": ["Carrefour", "Pam Firenze Ottaviani", "Interspar", "Eurospar", "Coop"],
         "shops": [
           "Rinascente Firenze",
           "Manzani Belle Arti",
@@ -8298,17 +8258,8 @@
         "cafes": ["Goppion Caffetteria", "Torrefazione Cannaregio"],
         "bakeries": ["Farini Bakery", "Gilli", "My Bakery"],
         "gelaterias": ["Amorino", "Venchi", "Gelatoteca Suso"],
-        "restaurants": [
-          "Cantine del Vino già Schiavi",
-          "Mamma Pizza Firenze",
-          "Trattoria Marione"
-        ],
-        "bars": [
-          "Dalla Moretta",
-          "YellowSquare Bar",
-          "Londra Palace",
-          "Fiddler's Elbow"
-        ]
+        "restaurants": ["Cantine del Vino già Schiavi", "Mamma Pizza Firenze", "Trattoria Marione"],
+        "bars": ["Dalla Moretta", "YellowSquare Bar", "Londra Palace", "Fiddler's Elbow"]
       },
       "description": "Time to kick off the Different Kind Hol-e-day series of the annum with a return to where it all started. There really is no need to give the rundown of the Thursday night travel. We did all the expected: airport bullet and bombs, overpriced coaffee (that lady was a bitch), Casino Royale to get hyped for Venice, etc. Let's just get to the good stuff. We arrived in Pakistan only to discover that our hotel in fact did live up to its three-star standard. It was by all means habitable, and by some, even quite pretty. Anyway straight out to the bars for some wasted and kebabs. Standard introductory night. I was feeling rather excited the next morning, for we were on an early start to where my love for Different Kind Hol-e-days began. *Whistle* *whistle* Venice, baby! Let's get facked ap, let's get facked ap. We actually managed to rise at a very decent time and slap an early morning coffee before the train from Mestre to Santa Lucia. There was even time for a stop in INTERSPAR!!\n\n... TO BE COMPLETED ...",
       "images": [
@@ -10004,10 +9955,7 @@
           "Assorted Meats"
         ],
         "bakeries": ["Mulliri Vjeter", "Mon Chèri"],
-        "gelaterias": [
-          "La Nocciola Gelateria Italiana",
-          "Cioccolatitaliani Bllok"
-        ],
+        "gelaterias": ["La Nocciola Gelateria Italiana", "Cioccolatitaliani Bllok"],
         "restaurants": [
           "Salt Tirana",
           "The Bell Sushi Bar",
@@ -10584,19 +10532,9 @@
           "Mundsburg",
           "Winterhude"
         ],
-        "attractions": [
-          "Der Club an der Alster e.V. Tennis Stadium",
-          "Planetarium",
-          "Stadtpark"
-        ],
+        "attractions": ["Der Club an der Alster e.V. Tennis Stadium", "Planetarium", "Stadtpark"],
         "accommodation": ["Generator Hamburg"],
-        "supermarkets": [
-          "Rewe",
-          "EDEKA",
-          "Denns Bio",
-          "Go Asia",
-          "Lotto Kiosk"
-        ],
+        "supermarkets": ["Rewe", "EDEKA", "Denns Bio", "Go Asia", "Lotto Kiosk"],
         "shops": [
           "Haushaltswaren & Küchengeräte Geb. Jürgens",
           "Winterwald",
@@ -11297,13 +11235,7 @@
           "Maison&Objet"
         ],
         "accommodation": ["Generator Paris"],
-        "supermarkets": [
-          "Franprix",
-          "Carrefour",
-          "La Vie Claire",
-          "Epic",
-          "G20"
-        ],
+        "supermarkets": ["Franprix", "Carrefour", "La Vie Claire", "Epic", "G20"],
         "shops": [
           "Le Bon Marché",
           "Vitra",
@@ -12354,12 +12286,7 @@
           "Birra Moretti Filtrata a Freddo",
           "The Niko Special"
         ],
-        "bakeries": [
-          "Orée Boulangerie",
-          "Paris Baguette",
-          "Daylesford Organic",
-          "Farini Bakery"
-        ],
+        "bakeries": ["Orée Boulangerie", "Paris Baguette", "Daylesford Organic", "Farini Bakery"],
         "gelaterias": ["Amorino", "Venchi"],
         "restaurants": ["Dishoom"],
         "bars": ["That Kensington Bar"]
@@ -13824,11 +13751,7 @@
         "shops": ["Geleria Dominikańska", "Big Smoke Store"],
         "consumables": ["Pierogi"],
         "bakeries": ["Popiół i Diament", "Green Caffè Nero", "Dickery"],
-        "restaurants": [
-          "Chopper Bar & Grill",
-          "Poké Poké",
-          "Pierogarnia Stary Młyn"
-        ],
+        "restaurants": ["Chopper Bar & Grill", "Poké Poké", "Pierogarnia Stary Młyn"],
         "bars": ["Nietota Bar"]
       },
       "description": "",
